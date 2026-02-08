@@ -1,0 +1,17 @@
+# Core dependencies
+torch>=2.0.0
+numpy>=1.24.0
+transformers>=4.36.0
+
+# Inference engine
+vllm>=0.3.0
+
+# Quantization backends
+bitsandbytes>=0.41.0
+auto-gptq>=0.6.0
+
+# Configuration
+pyyaml>=6.0
+
+# Testing
+pytest>=7.0.0

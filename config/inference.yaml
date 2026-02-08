@@ -1,0 +1,18 @@
+# vLLM Inference Configuration
+# ============================
+# Copy this file and modify for your use case.
+
+# Model to load (HuggingFace ID or local path)
+model: "meta-llama/Llama-2-7b-chat-hf"
+
+# Sampling / decoding parameters
+temperature: 0.0          # 0 = greedy decoding
+max_tokens: 2048          # Maximum new tokens to generate
+presence_penalty: 0.0     # Penalizes tokens that appeared at all
+frequency_penalty: 0.0    # Penalizes tokens proportional to frequency
+top_p: 1.0                # Nucleus sampling threshold
+
+# Engine parameters
+tensor_parallel_size: 1   # Number of GPUs for tensor parallelism
+gpu_memory_utilization: 0.90  # Fraction of GPU memory to use
+dtype: "auto"             # Weight dtype: auto, float16, bfloat16
